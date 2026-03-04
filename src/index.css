@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --red500: #ec755d;
+  --red300: #ffa896;
+  --red100: #f9ece2;
+  --brown950: #382314;
+  --brown400: #92857a;
+  --blue300: #88bfc5;
+  --blue200: #bee4e8;
+  --font-display: "Dm Sans", sans-serif;
+}
+
+html,
+body,
+#root {
+  @apply h-full font-display;
+}
+
+.text-preset-1 {
+  @apply text-5xl leading-[130%] tracking-normal font-bold;
+}
+
+.text-preset-2 {
+  @apply text-[32px] leading-[130%] tracking-normal font-bold;
+}
+
+.text-preset-3 {
+  @apply text-[32px] leading-[130%] tracking-normal font-bold;
+}
+
+.text-preset-4-bold {
+  @apply text-lg leading-[125%] tracking-normal font-bold;
+}
+
+.text-preset-4 {
+  @apply text-lg leading-[125%] tracking-normal font-normal;
+}
+
+.text-preset-5-bold {
+  @apply text-[15px] leading-[135%] tracking-normal font-bold;
+}
+.text-preset-5 {
+  @apply text-[15px] leading-[135%] tracking-normal font-normal;
+}
+
+.text-preset-6 {
+  @apply text-[12px] leading-[135%] tracking-normal font-normal;
+}
