@@ -27,7 +27,7 @@ body,
 }
 
 .text-preset-3 {
-  @apply text-[32px] leading-[130%] tracking-normal font-bold;
+  @apply text-[24px] leading-[130%] tracking-normal font-bold;
 }
 
 .text-preset-4-bold {

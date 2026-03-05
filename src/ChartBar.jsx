@@ -8,13 +8,19 @@ export default function ChartBar({ day, amount, chartHeight }) {
       <div
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className={`bar relative text-preset-5 w-9.25 rounded-[3px] hover:cursor-pointer hover:border `}
+        className={`bar relative text-preset-5 w-9.25 rounded-[3px] hover:cursor-pointer opacity-100 hover:opacity-80 transition duration-500`}
         style={{
           height: `${((amount / chartHeight) * 300).toFixed(0)}%`,
-          backgroundColor: `${day === "wed" ? "var(--blue300)" : "var(--red500)"}`,
+          backgroundColor: `${day === "wed" ? "var(--blue300)" : "var(--red500)"}
+          
+          `,
         }}
       >
-        <div className=" absolute w-18 h-10 right-1/2  bg-(--brown950)"></div>
+        <div
+          className={` ${isHovered ? "opacity-100" : "opacity-0"} absolute w-16 h-10 left-1/2 -translate-x-1/2 -top-12   bg-(--brown950) rounded-lg flex items-center justify-center text-white text-preset-4 transition duration-300 `}
+        >
+          ${amount}
+        </div>
       </div>
       <p className="text-preset-5 text-(--brown400)">{day}</p>
     </div>
